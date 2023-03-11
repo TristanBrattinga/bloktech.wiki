@@ -2,7 +2,7 @@
 * [Home](https://github.com/TristanBrattinga/bloktech/wiki)
 
 ## Concept | 
-* [Idea & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
+* [Concept](https://github.com/TristanBrattinga/bloktech/wiki/Concept)
 * [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
 * [Job Stories](https://github.com/TristanBrattinga/bloktech/wiki/Job-Stories)
 * [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
