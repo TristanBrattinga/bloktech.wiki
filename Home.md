@@ -7,5 +7,5 @@ I really wanted to chose a topic that spoke to me and that I found interesting. 
 ## My feature ⚙️ 
 The feature I chose to build for my matching application is registration. I chose this feature, because I was really interested in how this can be created. I also thought this would give me a little bit of a challenge. When registrating for the matching application, it is possible to fill out the form in order to create your account. You can specify preferences, log in and delete your account.
 
-### The README 📖 
+## The README 📖 
 For more practical and other information, see the [README.md](https://github.com/TristanBrattinga/bloktech#readme).
