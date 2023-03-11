@@ -1,5 +1,5 @@
-## Home
-[Home](https://github.com/TristanBrattinga/bloktech/wiki)
+
+## [Home](https://github.com/TristanBrattinga/bloktech/wiki) |
 
 ## Concept | 
 * [Idea & Concept](https://github.com/cmda-bt/pt-course-21-22/wiki/concept)
