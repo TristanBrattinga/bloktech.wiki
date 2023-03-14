@@ -4,7 +4,7 @@ At first I didn't think there would be any apps out there related to finding con
 ### Bandsintown
 Image here
 
-_Deahl, D. (2020, 24 maart). Bandsintown will help musicians get faster access to Twitch monetization. The Verge. https://www.theverge.com/2020/3/24/21193190/twitch-bandsintown-artists-affiliate-program-coronavirus-pandemic_
+<sub>_Deahl, D. (2020, 24 maart). Bandsintown will help musicians get faster access to Twitch monetization. The Verge. https://www.theverge.com/2020/3/24/21193190/twitch-bandsintown-artists-affiliate-program-coronavirus-pandemic_</sub>
 
 Bandsintown is my personal favorite. It has a very user friendly interface. It's probably also the most know app for finding concerts. The app is really smooth to use and I will be likely to start using this one for finding concerts myself.
 * Great artist integration from Spotify, Facebook or the local music on your phone.
@@ -17,6 +17,8 @@ Bandsintown is my personal favorite. It has a very user friendly interface. It's
 ### Songkick
 Image here
 
+<sub>_PCMag. (2018, 18 mei). Songkick Review. PCMAG. https://www.pcmag.com/reviews/songkick_</sub>
+
 Songkick is also a very good alternative to Bandsintown. It has got the same concept as Bandsintown, but it lacks usability in a few places.
 
 * Good artist integration from Spotify.
@@ -27,6 +29,8 @@ Songkick is also a very good alternative to Bandsintown. It has got the same con
 ### StubHub
 Image here
 
+<sub>_N. (2021, 6 oktober). Is Stubhub Reliable? The Most Comprehensive Review Online - Ticket Site Reviews SeatPick Blog - Event Tickets | Reviews, Tips & More. SeatPick Blog - Event Tickets | Reviews, Tips & More. https://seatpick.com/blog/is-stubhub-reliable-stubhub-review-online_</sub>
+
 StubHub is actually more a ticket vendor app. You can find all sort of events from music, to football. It has some good features but it is not fully in line with the topic I have chosen. It is still in the list because you can find concerts, festivals, etc.
 
 * Able to track favorite artists.
@@ -36,6 +40,8 @@ StubHub is actually more a ticket vendor app. You can find all sort of events fr
 
 ### Eventbrite
 Image here
+
+<sub>_Eventbrite. (z.d.). Eventbrite. https://www.eventbrite.nl/_</sub>
 
 Eventbrite is not solely focused on music and tends more toward buying tickets. You can find local, small events and some bigger events.
 * Search capabilities are minimal
