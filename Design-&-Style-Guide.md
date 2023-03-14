@@ -27,7 +27,9 @@ I have searched on different design websites for inspiration. This is a good way
 <img src="https://user-images.githubusercontent.com/96078643/225136243-23aa9bc8-cd68-4a70-b028-e65f0ed5f520.jpg"  height="300">
 
 # Moodboard 
+To get a global idea of the topic I chose, I did some research and made a moodboard. This gives me a visualisation of how my application could look and what other apps are doing. From this moodboard I can extract colours, fonts or maybe some other design ideas.
 
+<img src="https://user-images.githubusercontent.com/96078643/225155197-0604716a-3eee-420f-a507-e1f0b96a31e9.png"  height="500">
 
 
 # Brand title 🔥 
@@ -48,7 +50,7 @@ For the brand title I had a really tough time, because coming up with names, nev
 
 Sources used:
 
-For inspiration
+For inspiration & moodboard
 * [Dribbble](https://dribbble.com/)
 * [Pinterest](https://nl.pinterest.com/)
 * [Google Images](https://www.google.nl/imghp?hl=nl&ogbl)
