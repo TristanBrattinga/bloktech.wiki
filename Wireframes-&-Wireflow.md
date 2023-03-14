@@ -10,6 +10,6 @@ I have made wireframes as a rough sketch for my matching application. This is to
 <img src="https://user-images.githubusercontent.com/96078643/225163820-8af8e476-e0b7-4601-b485-dacc50fe9d6d.png"  height="400"> 
 
 # Wireflow 🔀 
-From the wireframes above I made a wireflow. Here you can see how to flow through the application runs. Also I highlighted some of the features from my application.
+From the wireframes above I made a wireflow. Here you can see how to flow through the application runs. I also highlighted some of the features from my application.
 
 <img src="https://user-images.githubusercontent.com/96078643/225165738-d36d7c1b-54f5-4fa9-a3a8-21ec95d3c339.jpg" width="1080">
