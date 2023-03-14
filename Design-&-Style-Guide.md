@@ -28,12 +28,18 @@ I have searched on different design websites for inspiration. This is a good way
 
 # Moodboard 
 
-# Brand title 
-For the brand title I had a really tough time, because choosing names a never comes easy to me. So I decided to make a mindmap of keywords and possible names for my application. 
+
+
+# Brand title 🔥 
+For the brand title I had a really tough time, because coming up with names, never comes easy to me. So I decided to make a mindmap of keywords and possible names for my application. 
+
+<img src="https://user-images.githubusercontent.com/96078643/225151112-42b1d4f9-14e6-4be8-a11c-4094a5adddab.jpg"  height="400">
 
 # Colors
 
 # Fonts
+
+
 
 # Assets????
 
