@@ -1,4 +1,4 @@
-# Legend
+# Table of contents
 * [Home](https://github.com/TristanBrattinga/bloktech/wiki)
 
 ## Concept | 
