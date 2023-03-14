@@ -3,11 +3,12 @@
 
 ## Concept | 
 * [Concept](https://github.com/TristanBrattinga/bloktech/wiki/Concept)
-* [Target Audience](https://github.com/cmda-bt/pt-course-21-22/wiki/audience)
+* [Benchmark](https://github.com/TristanBrattinga/bloktech/wiki/Benchmark)
+* [Target Audience](https://github.com/TristanBrattinga/bloktech/wiki/Target-Audience)
 * [Job Stories](https://github.com/TristanBrattinga/bloktech/wiki/Job-Stories)
-* [Requirements](https://github.com/cmda-bt/pt-course-21-22/wiki/requirements)
-* [Design & Styling](https://github.com/cmda-bt/pt-course-21-22/wiki/design)
-* [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
+* [Requirements List & MoSCoW](https://github.com/TristanBrattinga/bloktech/wiki/Requirements-List-&-MoSCoW)
+* [Design & Style Guide](https://github.com/TristanBrattinga/bloktech/wiki/Design-&-Style-Guide)
+* [Wireframes & Wireflow](https://github.com/TristanBrattinga/bloktech/wiki/Wireframes-&-Wireflow)
 
 ## Configuration | 
 * [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
