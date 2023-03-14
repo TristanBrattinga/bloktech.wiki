@@ -1,4 +1,4 @@
-# Target Audience
+# Target Audience 👥 
 The target audience for my matching application will be mostly young people. This will range from the age of 18 to 25. This doesn't mean the app won't be for younger or older people. Most of the time people under 18 years old are not allowed at concerts, because the minimum age is 18+. Older people will be less interested in keeping track on artists and using a seperate app for this. That is why I chose young adults as my target audience. 
 
 ## Young adults 👦 
