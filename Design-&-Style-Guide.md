@@ -37,10 +37,13 @@ For the brand title I had a really tough time, because coming up with names, nev
 
 <img src="https://user-images.githubusercontent.com/96078643/225151112-42b1d4f9-14e6-4be8-a11c-4094a5adddab.jpg"  height="400">
 
+The final name I came up with is: **Mix & Match**. I like this brand name, because it easily represents what the application is for.
+
 # Colors
+TBD
 
 # Fonts
-
+For the fonts i 
 
 
 # Assets????
