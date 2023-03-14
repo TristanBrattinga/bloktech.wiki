@@ -1,5 +1,3 @@
-# Concept 📃 
-
 # Research 🔎 
 At first I didn't think there would be any apps out there related to finding concerts. That's how I came to this idea. I really like going to concerts myself but I really have to check the agenda's of all the different venues in town. I also follow the artists I wanna see on social media, to stay up to date. This can sometimes be a lot of work and it's possible you miss a show or forget to buy tickets. That's where I saw an opening. I started to do some research and I found a page where they higlight a few apps that sort of have this concept. It is just that they are not all really focused on the same goal. Read on and I will explain!
 
