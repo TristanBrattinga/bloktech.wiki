@@ -6,8 +6,8 @@ What does the document structure look like in MongoDB?
 Did you use multiple collections?
 It can be helpful to visualize the database with diagrams or screenshots of your cluster.
 
-# Database Structure
+# Database Structure 
 
 ## Datatypes :
-## Mongoose
+## Mongoose 
 ## MongoDB overview
