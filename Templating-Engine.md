@@ -1,4 +1,4 @@
-## What are templating engines?  
+## What are templating engines? ⚙️   
 
 ![template-engine](https://user-images.githubusercontent.com/96078643/231565515-6f9e68e7-4908-4aff-b74a-a4c73ce9684e.png)
 
