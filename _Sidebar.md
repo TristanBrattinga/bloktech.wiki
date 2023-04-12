@@ -17,7 +17,7 @@
 * [Deployment](https://github.com/TristanBrattinga/bloktech/wiki/Deployment)
 
 ## Server-side | 
-* [Templating engine](https://github.com/TristanBrattinga/bloktech/wiki/Templating-Engine)
+* [Templating engine](https://github.com/TristanBrattinga/bloktech/wiki/Templating-Engine-%F0%9F%9A%80)
 * [Application structure](https://github.com/TristanBrattinga/bloktech/wiki/Application-Structure)
 * [Database structure](https://github.com/TristanBrattinga/bloktech/wiki/Database-Structure)
 
