@@ -5,8 +5,6 @@ How did you structure your routes (did you mvc)?
 
 # Application Structure 🏢  
 
-For my application structure I have 
-
 ## Client-server Flow ↔️ 
 
 
