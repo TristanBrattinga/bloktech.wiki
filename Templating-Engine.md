@@ -16,13 +16,12 @@ dynamic web pages with complex logic and conditional statements.
 
 ![1_-8c5bXmKhpKg8NRnBMu0zQ](https://user-images.githubusercontent.com/96078643/231510778-f9da2c03-9ed9-4420-ae84-6f6a21c9a4b0.gif)
 
-I chose for the EJS templating engine because most of my teachers were using this engine and also a lot of examples on the internet use it. I researched all the above templating engines and found out that EJS is my preferred choice. At first when I was taught about the EJS syntax it looked like straight up alien-writing, but then I got to learn more about it and it was actualy very easy to understand. 
+I chose for the EJS templating engine because most of my teachers were using this engine and also a lot of examples on the internet use it. I researched all of the templating engines above and found out that EJS is my preferred choice. At first when I was taught about the EJS syntax it looked like straight up alien-writing, but then I got to learn more about it and it was actualy very easy to understand. 
 
-One of the main reasons and a benefit of EJS is that I can use JavaScript in the template files, which means that they can create dynamic content with ease. EJS supports a range of features, including conditional statements, loops, and includes, allowing developers to create complex templates that are easy to read and maintain.
+One of the main reasons and a benefits of EJS is that I can use JavaScript in the template files, which means that I can easily create dynamic content. EJS supports a range of features, including conditional statements, loops, and includes, allowing developers to create complex templates that are easy to read and maintain. It can be used with various frameworks and platforms, such as Node.js and Express.
 
-EJS can be used with various frameworks and platforms, such as Node.js and Express.
-
-However, one potential drawback of EJS is that it can be slower than some other templating engines, especially when dealing with large datasets. This is because it generates the HTML document on the server side before sending it to the client, which can result in slower load times.
+However, one slight disadvantage to other templating engines can be, is that EJS can sometimes be slower. This is especially when dealing with large datasets. This is because it generates the HTML document on the server side before sending it to the client, which can result in slower load times.
+> A solution to this problem could be to use compression (e.g, gzip).
 
 ### Features
 
