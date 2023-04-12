@@ -13,7 +13,7 @@ dynamic web pages with complex logic and conditional statements.
 ## Which temlating engine did I chose and why?
 
 ![1_-8c5bXmKhpKg8NRnBMu0zQ](https://user-images.githubusercontent.com/96078643/231510778-f9da2c03-9ed9-4420-ae84-6f6a21c9a4b0.gif)
-https://medium.com/nerd-for-tech/tuturial-node-js-how-to-use-engine-ejs-10b9323ab49a
+<sub>Antunes, P. (2022, 7 januari). Tuturial Node.js: how to use engine EJS. - Nerd For Tech - Medium. Medium. https://medium.com/nerd-for-tech/tuturial-node-js-how-to-use-engine-ejs-10b9323ab49a</sub>
 
 I chose for the EJS templating engine because most of my teachers were using this engine and also a lot of examples on the internet use it. I researched all of the templating engines above and found out that EJS is my preferred choice. At first when I was taught about the EJS syntax it looked like straight up alien-writing, but then I got to learn more about it and it was actualy very easy to understand. 
 
