@@ -4,6 +4,11 @@
 
 Templating engines are tools used in web development to generate dynamic HTML pages based on a template and some data. They allow developers to separate the presentation logic from the application logic. A Templating engine takes a template file that includes placeholders for dynamic content and processes it with a set of data to generate a complete HTML document. This allows developers to create reusable templates that can be used to display different content on a web page. This makes it that there is no need to duplicate the HTML markup. Templating engines usually provide features such as conditional statements, loops, and variables to allow developers to create dynamic content with ease. 
 
+
+***
+
+
+
 ### Which templating engines are there?
 
 * [EJS](https://ejs.co/) is a templating engine that allows you to embed JavaScript code directly in your HTML templates. This makes it easy to create 
@@ -11,6 +16,10 @@ dynamic web pages with complex logic and conditional statements.
 * [Handlebars.js](https://handlebarsjs.com/) Handlebars is also a popular templating engine that uses a simple syntax and can be used with a variety of programming languages. Handlebars is a good choice if you want to keep your templates as simple as possible and avoid using complex logic or conditional statements.
 * [Mustache.js](https://mustache.github.io/) is another popular templating engine that is similar to Handlebars in many ways. Mustache is known for its simplicity and flexibility, and it can be used with a wide range of programming languages.
 * [Pug](https://pugjs.org/api/getting-started.html) (formerly known as Jade) is a templating engine that uses a unique syntax that is designed to be easy to read and write. Pug is a good choice if you want to create templates that are both simple and expressive.
+
+
+***
+
 
 ### Which temlating engine did I chose and why?
 
@@ -22,6 +31,10 @@ One of the main reasons and a benefits of EJS is that I can use JavaScript in th
 
 However, one slight disadvantage to other templating engines can be, is that EJS can sometimes be slower. This is especially when dealing with large datasets. This is because it generates the HTML document on the server side before sending it to the client, which can result in slower load times.
 > A solution to this problem could be to use compression (e.g, gzip).
+
+
+***
+
 
 ### Features
 
