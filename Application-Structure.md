@@ -18,7 +18,7 @@ For my application structure I have
 
 There are the steps of the client-server flow:
 
-<img src="https://user-images.githubusercontent.com/96078643/231589151-7a27ad66-aecf-466f-8e94-3a5040a35777.png" height="400px">
+<img src="https://user-images.githubusercontent.com/96078643/231589151-7a27ad66-aecf-466f-8e94-3a5040a35777.png" height="350px">
 
 1. The client sends a request to the server in the form of an HTTP request. This can be registrating, logging in or deleting a user. All of these requests happen through forms on the client-side.
 2. The server receives the request and processes it, performing any necessary actions and returning a response to the client.
