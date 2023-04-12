@@ -24,6 +24,22 @@ However, one slight disadvantage to other templating engines can be, is that EJS
 
 ## Features
 
+EJS (Embedded JavaScript) has a range of additional plugins and features that can enhance its functionality and make it easier to use. Here are some of the most popular ones:
+
+Express.js Integration: EJS is commonly used with the Express.js web application framework, and there is a dedicated package for EJS-Express integration called "ejs-mate." This package provides additional features like layout support and partials that make it easier to create reusable and maintainable templates.
+
+Layout Support: EJS allows developers to define a common layout for their web pages using the "layout" feature. This allows developers to create a base layout that includes headers, footers, and other common elements, and then include specific content within the layout.
+
+Partial Support: EJS also supports the use of partials, which are small template files that can be reused across multiple web pages. This can be useful for creating common elements like navigation menus or footer sections that appear on multiple pages.
+
+Custom Tags: EJS allows developers to define custom tags that can be used within the template files. This can be useful for creating shorthand syntax for commonly used elements or for defining custom logic that can be reused across multiple templates.
+
+Client-Side Rendering: EJS can also be used for client-side rendering, which allows web pages to be generated on the client side using JavaScript rather than on the server side. This can improve performance and reduce server load, especially for large datasets.
+
+Asynchronous Rendering: EJS also supports asynchronous rendering, which allows web pages to be generated asynchronously in the background. This can improve performance by allowing other parts of the web page to load while the template is being processed.
+
+Overall, EJS is a powerful templating engine with a range of additional plugins and features that can enhance its functionality and make it easier to use. Whether you're looking to improve performance, create reusable templates, or customize the syntax of your templates, EJS has something to offer.
+
 
 
 ## Additional features/plugins
