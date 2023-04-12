@@ -28,7 +28,7 @@ However, one slight disadvantage to other templating engines can be, is that EJS
 
 ## Additional features/plugins
 
-Something I found very annoying was that there was no support for EJS inside of Visual Studio Code. 
+Something I found very annoying was that VS Code didn't recognize what EJS was. It didn't give recommendations or feedback when developing with EJS. I started to look for a VS Code extension that maybe gave me the ability to have [EJS Language Support](https://marketplace.visualstudio.com/items?itemName=DigitalBrainstem.javascript-ejs-support), and there was!!
 
 
 
