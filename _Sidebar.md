@@ -11,22 +11,22 @@
 * [Wireframes & Wireflow](https://github.com/TristanBrattinga/bloktech/wiki/Wireframes-&-Wireflow)
 
 ## Configuration | 
-* [Version Control](https://github.com/cmda-bt/pt-course-21-22/wiki/git)
-* [Local Dev Environment](https://github.com/cmda-bt/pt-course-21-22/wiki/local)
-* [Linters and Standards](https://github.com/cmda-bt/pt-course-21-22/wiki/linters)
-* [Deployment](https://github.com/cmda-bt/pt-course-21-22/wiki/deployment)
+* [Version Control](https://github.com/TristanBrattinga/bloktech/wiki/Version-Control)
+* [Local Dev Environment](https://github.com/TristanBrattinga/bloktech/wiki/Local-Dev-Environment)
+* [Linters and Standards](https://github.com/TristanBrattinga/bloktech/wiki/Linters-and-standards)
+* [Deployment](https://github.com/TristanBrattinga/bloktech/wiki/Deployment)
 
 ## Server-side | 
-* [Templating engine](https://github.com/cmda-bt/pt-course-21-22/wiki/templating)
-* [Application structure](https://github.com/cmda-bt/pt-course-21-22/wiki/structure)
-* [Database structure](https://github.com/cmda-bt/pt-course-21-22/wiki/database)
+* [Templating engine](https://github.com/TristanBrattinga/bloktech/wiki/Templating-engine)
+* [Application structure](https://github.com/TristanBrattinga/bloktech/wiki/Application-Structure)
+* [Database structure](https://github.com/TristanBrattinga/bloktech/wiki/Database-Structure)
 
 ## Client-side | 
-* [Progressive Enhancement](https://github.com/cmda-bt/pt-course-21-22/wiki/enhancement)
-* [API's research](https://github.com/cmda-bt/pt-course-21-22/wiki/api)
-* [Client-side Component](https://github.com/cmda-bt/pt-course-21-22/wiki/component)
+* [Progressive Enhancement](https://github.com/TristanBrattinga/bloktech/wiki/Progressive-Enhancement)
+* [API's research](https://github.com/TristanBrattinga/bloktech/wiki/API's)
+* [Client-side Component](https://github.com/TristanBrattinga/bloktech/wiki/Client-side-Component)
 
 ## Meta | 
-* [Feedback](https://github.com/cmda-bt/pt-course-21-22/wiki/feedback)
-* [Process](https://github.com/cmda-bt/pt-course-21-22/wiki/process)
-* [Resources](https://github.com/cmda-bt/pt-course-21-22/wiki/resources)
+* [Feedback](https://github.com/TristanBrattinga/bloktech/wiki/Feedback)
+* [Process](https://github.com/TristanBrattinga/bloktech/wiki/Process)
+* [Resources](https://github.com/TristanBrattinga/bloktech/wiki/Resources)
