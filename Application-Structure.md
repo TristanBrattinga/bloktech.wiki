@@ -14,11 +14,13 @@ For my application structure I have
 
 ## Client-server Flow ↔️ 
 
-The client-
+
 
 There are the steps of the client-server flow:
 
-1. The client sends a request to the server in the form of an HTTP request. This can be registrating, logging in or deleting 
+<img src="https://user-images.githubusercontent.com/96078643/231589151-7a27ad66-aecf-466f-8e94-3a5040a35777.png" height="300px">
+
+1. The client sends a request to the server in the form of an HTTP request. This can be registrating, logging in or deleting a user. All of these requests happen through forms on the client-side.
 2. The server receives the request and processes it, performing any necessary actions and returning a response to the client.
 3. The client receives the response and processes it, displaying the result to the user or taking some other action based on the response.
 
