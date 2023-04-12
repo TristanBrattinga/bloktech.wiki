@@ -11,3 +11,9 @@ Did you encouter any problems while setting up GitHub?
 
 Are you using SSH or personal access token?
 Did you have any merge conflicts or problems when merging?
+
+# Version Control
+
+For the version control I am using git. Learning git has been a very fun and interesting process.
+
+At first 
