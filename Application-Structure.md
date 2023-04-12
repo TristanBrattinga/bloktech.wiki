@@ -15,7 +15,8 @@ For my application structure I have
 
 
 <img src="https://user-images.githubusercontent.com/96078643/231589151-7a27ad66-aecf-466f-8e94-3a5040a35777.png" height="350px">
-<sub></sub>
+
+<sub>Madooei, A. (z.d.). Client-server Application - OOSE. https://madooei.github.io/cs421_sp20_homepage/client-server-app/</sub>
 
 There are the steps of the client-server flow:
 
