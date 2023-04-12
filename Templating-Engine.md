@@ -48,5 +48,5 @@ Overall, EJS is a powerful and flexible templating engine that allows me to crea
 
 Sources used:
 
-https://studysection.com/blog/what-is-templating-engines-some-commonly-used-templating-engines-with-examples/
-https://www.codementor.io/@kishandevaliya/why-use-ejs-template-engine-with-expressjs-instead-of-handlebars-15tc0hiefq
+* [Studysection.com](https://studysection.com/blog/what-is-templating-engines-some-commonly-used-templating-engines-with-examples/)
+* [Codementor.io](https://www.codementor.io/@kishandevaliya/why-use-ejs-template-engine-with-expressjs-instead-of-handlebars-15tc0hiefq)
