@@ -32,6 +32,8 @@ I also made it possible to delete an account. The user must click a button and t
 
 ## File structure & MVC ♻️ 
 
+In my server.js file I configured routes for the index and the user. In the index route I simply handle the index page of my application. From here you can go to the user route where you can register and log in. In the user route I have get and post routes for registrating, logging in and deleting the user. I split up the user routes using controllers. So the registration part and the login part have their own controller.
+
 Down below you can see my file structure. I am using [MVC](https://developer.mozilla.org/en-US/docs/Glossary/MVC)(Model-View-Control) for the file structure of my application. 
 
 <img src="https://user-images.githubusercontent.com/96078643/231580895-419d1e60-9638-46e0-a0e7-88cd1a5f5987.jpg" height="500px">
