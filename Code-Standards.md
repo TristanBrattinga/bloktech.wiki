@@ -1,5 +1,7 @@
 # Code Standards
-We have established code standards for the team to ensure that the written code, workflow and installing packages remain consistent in the repository.
+<img src="https://user-images.githubusercontent.com/96078643/231752936-b798605d-a593-4a96-8967-6bc140480e71.jpg" width="700px">
+
+<sub>https://www.multidots.com/importance-of-code-quality-and-coding-standard-in-software-development/</sub>
 
 ### ES6
 I am making use of ES6, which allows me to use arrow functions, simplified object and arrow creation and `let` and `const` variables.
