@@ -6,3 +6,13 @@ Do you use any specific extensions that you find handy?
 Did you tweak your settings.json in your code editor do enable / disable features?
 Do you have any custom dotfiles?
 Did you change your CLI (shell), change your prompt, create aliases?
+
+# Local Dev Environment
+
+## Code editor
+
+I use VS Code as my go to code editor. I have never tried 
+
+## Extensions
+
+## 
