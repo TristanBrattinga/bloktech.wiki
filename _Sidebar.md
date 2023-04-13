@@ -12,6 +12,7 @@
 
 ## Configuration | 
 * [Version Control](https://github.com/TristanBrattinga/bloktech/wiki/Version-Control)
+* [Code Standards](https://github.com/TristanBrattinga/bloktech/wiki/Code-Standards)
 * [Local Dev Environment](https://github.com/TristanBrattinga/bloktech/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/TristanBrattinga/bloktech/wiki/Linters-and-standards)
 * [Deployment](https://github.com/TristanBrattinga/bloktech/wiki/Deployment)
