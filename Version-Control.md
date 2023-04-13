@@ -35,7 +35,7 @@ After you have written a good commit message it is time to push your work to Git
 
 `git push`
 
-At first I just added all my files for staging and wrote some clear commit messages about what changes I made. This was not very good because different files had different changes and thus should also have different commit messages. I then came up with a standard for commit messages. I made up a system to label my commits. I also started to add files that belonged together to have the same commit messages, rather than just staging everything at once. On my [Code Standards](https://github.com/TristanBrattinga/bloktech/wiki/Code-Standards) page you can read about the labels I use for my commit messages. 
+At first I just added all my files for staging and wrote some clear commit messages about what changes I made. This was not very good because different files had different changes and thus should also have different commit messages. I then came up with a standard for commit messages. I made up a system to label my commits. I also started to add files that belonged together to have the same commit messages, rather than just staging everything at once. On my [Code Standards](https://github.com/TristanBrattinga/bloktech/wiki/Code-Standards#commit-messages) page you can read about the labels I use for my commit messages. 
 
 I commited when I made a big change in my project. This would be adding files and adding big chunks of my feature. Afterwards I think it would have been more clever to also commit small changes. Later on when looking at older code it makes it much easier to understand and find. Most of the time I was bugfixing, so then I would not commit as often. Just when the problem was solved.
 
