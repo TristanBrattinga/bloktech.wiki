@@ -56,6 +56,8 @@ With this extension VS Code recognizes EJS templating. It gives snippets of the 
 ### [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
 <img src="https://user-images.githubusercontent.com/96078643/231896956-aa5c80fc-603d-4005-ac5d-dded79b72f95.jpg" width="200px">
 
+<sub>ESLint - Visual Studio Marketplace. (z.d.). https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint</sub>
+
 This extension is to integrate ESLint into VS Code. I have kept my configuration pretty simple, but when wanting to configurate more about ESLint, this is a must when linting. With this extension you can not just see the errors, but also fix them easier and get feedback and documentation.
 
 ***
@@ -63,6 +65,8 @@ This extension is to integrate ESLint into VS Code. I have kept my configuration
 ### [Comment Headers](https://marketplace.visualstudio.com/items?itemName=akmarnafi.comment-headers)
 
 ![howto](https://user-images.githubusercontent.com/96078643/231897663-fa7fba55-4e7b-4d67-81c4-1a1f6c0d55ba.gif)
+
+<sub>Comment headers - Visual Studio Marketplace. (z.d.). https://marketplace.visualstudio.com/items?itemName=akmarnafi.comment-headers</sub>
 
 This extension is really useful when dealing with bigger applications. It keeps everything organized and you can divide blocks of code very easy. It makes your code more readable and when using certain headers for certain part you develop a standard in building out your code. 
 
