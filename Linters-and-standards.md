@@ -1,39 +1,52 @@
 # Linters & Formatters 
 
+![application management blog - How to write better code with linting, formatting, and analysis tools](https://user-images.githubusercontent.com/96078643/231901229-4462b4f6-2e77-4d57-b8b1-52dba950c288.png)
+<sub>Rautiainen, O. (2020, 10 december). How to write better code with linting, formatting, and analysis tools. Eficode.com. https://www.eficode.com/blog/how-to-write-better-code-with-tools</sub>
+
+
 Linters and formatters are tools used in web development to improve the quality and readability of code.
 
-* A linter is a tool that analyzes code and identifies potential errors, bugs, or violations of best practices. Linters can help catch issues like syntax errors, variable naming conventions, and code formatting inconsistencies. By catching these issues early, linters can help improve the quality and reliability of the code.
+* A linter is a tool that analyzes code and identifies potential errors, bugs, or violations. Linters can help catch issues like syntax errors, variable naming conventions, and code formatting inconsistencies. By catching these issues early, linters can help improve your quality and reliability of the code.
 
-* A formatter, on the other hand, is a tool that automatically formats code to adhere to a specific style guide or set of rules. This can include things like indentation, spacing, and line length. By enforcing a consistent style throughout the codebase, formatters can make code easier to read and maintain, and reduce the likelihood of errors and bugs.
+* A formatter, on the other hand, is a tool that automatically formats code to support a specific style guide or set of rules. This can include things like indentation, spacing, and line length. By enforcing a consistent style throughout the codebase, formatters can make code easier to read and maintain, and reduce the likelihood of errors and bugs.
 
 ## Different kinds of linters
 
-* ### ESLint
-  ESLint is a popular open-source linting tool for JavaScript. It is designed to analyze code for potential errors, bugs, and violations of best practices, as well as enforce coding conventions and style guidelines. ESLint is highly configurable and supports plugins, making it a flexible tool that can be customized to meet the needs of a wide range of JavaScript projects.
+* ### [ESLint](https://eslint.org/)
+  ESlint is highly configurable, allowing to customize the linting rules to my own specific coding styles and preferences. ESlint also has a large and active community, providing continuous support, updates, and a vast library of plugins and extensions.
 
-  One reason why ESLint is better than some other linters is its flexibility and customizability. ESLint has a wide range of configuration options, which allows developers to customize the tool to fit their specific needs and coding style. ESLint also supports plugins, which means that developers can extend the tool's functionality to analyze specific aspects of their code or enforce custom rules.
-
-  Another advantage of ESLint is its large and active community. Because ESLint is widely used, there is a wealth of resources and support available, including documentation, tutorials, and plugins. The community is also constantly working to improve and update the tool, which ensures that it stays relevant and up-to-date with the latest developments in JavaScript.
-
-  ESLint also has strong integrations with popular development environments and tools, including Visual Studio Code, Atom, and Webpack. This makes it easy to incorporate ESLint into the development workflow, and ensures that potential issues are caught early in the development process.
-
-  Overall, ESLint is a powerful and flexible tool that can help developers catch errors and enforce best practices in their JavaScript code. Its configurability, plugin support, active community, and strong integrations make it a top choice for many JavaScript developers.
-* ### JSHint
+  On other very big benefit is, that ESlint provides real-time feedback during coding, making it easier to identify and fix issues before they become problems. Also the integration with VS Code is amazing.
+* ### [JSHint](https://jshint.com/)
   Is a popular linting tool that is similar to ESLint. It has a simpler configuration and rule set, but may not be as flexible as ESLint.
-* ### JSLint 
+* ### [JSLint](https://www.jslint.com/)
   Is a more opinionated linting tool that enforces a specific set of rules and best practices. It can be a good choice for developers who want a more prescriptive approach to code quality.
-* ### Flow 
-  Is a static type checker for JavaScript that can help catch type errors and other issues in the code. It is not strictly a linter, but can be used in conjunction with a linter to provide more comprehensive code analysis.
-* ### TypeScript 
-  Is a superset of JavaScript that adds static typing and other features to the language. Like Flow, it is not strictly a linter, but can be used in conjunction with a linter to provide more comprehensive code analysis.
 
-Write about how you implemented linters and how you researched them.
-
-What linters did you research and why did you chose a specific linter to install into your project?
 What formatters did you research and why did you chose a specific linter to install into your project?
 How are your linters and formatters being used? Through NPM run script? With an extension in your code editor?
 How did you configure the linters and what rules are you using?
 
+## ESLint configuration
+
+### Usage
+I use ESLint through the VS Code extension. This makes it a lot easier to use and less time needed to configure. This way it also has automatic features enabled like, real-time feedback while coding. This extension makes ESLint unstoppable!
+
+### Rules
+Down below you can the different rules I have specified for ESLint. The first four rules are linked to my code standards which I incorporate in every project of mine.
+
+<img width="295" alt="Schermafbeelding 2023-04-14 010436" src="https://user-images.githubusercontent.com/96078643/231901564-d93e9d5f-11df-414d-bbeb-f5be2a00a389.png">
+
+The last rule is to configure ESLint with Prettier. This way code gets formatted according to Prettier. By putting at the end of the rules it can overwrite potential other rules that Prettier sees different.
+
+## Formatter configuration
+![f6f27280-61e5-11e9-8759-33288e842a50](https://user-images.githubusercontent.com/96078643/231894897-9ecc682a-147e-471d-a675-cde2ad6aa555.png)
+<sub>Prettier. (z.d.). GitHub - prettier/prettier: Prettier is an opinionated code formatter. GitHub. https://github.com/prettier/prettier</sub>
+
+For the formatter I have not really done a lot of research, because [Prettier](https://prettier.io/) was the obvious choice. ESLint and Prettier have a seamless integration with eachother. I have also set Prettier as an extension for the formatting in VS Code. This way code gets formatted on paste and save.
+
+<img width="453" alt="Schermafbeelding 2023-04-14 012229" src="https://user-images.githubusercontent.com/96078643/231903544-569076ff-ab7a-4c2b-b20b-76802eea7c65.png">
 
 
-<img width="260" alt="Schermafbeelding 2023-04-13 140841" src="https://user-images.githubusercontent.com/96078643/231753823-88404f85-8871-4705-9709-73a9bde91d0b.png">
+
+
+
+
