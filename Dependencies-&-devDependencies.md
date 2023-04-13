@@ -1,4 +1,8 @@
-## Package manager
+## Package manager 📦 🧑‍💼 
+
+<img width="500px" alt="Schermafbeelding 2023-04-13 230822" src="https://user-images.githubusercontent.com/96078643/231883262-0e5d78d9-87b8-4e82-aff3-c9c65911c2fb.png">
+
+<sub>Modulecounts. (z.d.). http://www.modulecounts.com/</sub>
 
 A package manager is a software tool where you can install, update and manage software packages. These are pre-made modules that are ready to use for your own software application. They can be used for operating systems, programming languages, and application frameworks. Package managers can make it a lot easier to manage dependencies for your application.
 
@@ -15,16 +19,16 @@ Npm is the default package manager for Node.js applications, so it has the most 
 ![what-is-npm](https://user-images.githubusercontent.com/96078643/231882015-d45a957c-1aab-4268-83e3-a4ce552bb7cb.png)
 <sub>Abba, I. (2022). What Is npm? An Introduction to Node’s Package Manager. Kinsta®. https://kinsta.com/knowledgebase/what-is-npm/</sub>
 
-## Dependencies
+## Dependencies 🅰️ 
 
 Dependencies are external software components that a software application relies on to function properly. They can be other software modules, libraries, frameworks, or even other applications or services. Dependencies need to be installed and configured correctly for the application to work as intended. They are managed through a configuration file called package.json, which lists all the dependencies required by the application. Managing dependencies is an important part of development to make sure the application runs correctly.
 
 
-## devDependencies
+## devDependencies 🅱️ 
 
 Devdependencies are software modules that are only required during development and testing of an application. They are not needed for the application to run in a production environment. Devdependencies are managed separately from dependencies and can be installed using the `npm install` command with the `--save-dev` option.
 
-## Global & Local
+## Global & Local 🌐 🆚 📍 
 
 It is also available to install npm packages global or local. The main difference between global and local installation of npm packages is where the packages are installed and how they are used.
 
@@ -36,7 +40,7 @@ Global packages are typically used for command-line tools and utilities that are
 > A good example of a package that should be globally installed is [nodemon](https://nodemon.io/).
 
 
-## Used Packages
+## Used Packages 📦 
 
 I used the `NPM package manager` with Node.js to install and use packages for my application. Down below you can find a list of the installed packages and what they do:
 
