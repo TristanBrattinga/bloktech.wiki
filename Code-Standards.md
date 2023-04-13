@@ -1,7 +1,7 @@
 # Code Standards
 <img src="https://user-images.githubusercontent.com/96078643/231752936-b798605d-a593-4a96-8967-6bc140480e71.jpg" width="700px">
 
-<sub>https://www.multidots.com/importance-of-code-quality-and-coding-standard-in-software-development/</sub>
+<sub>Gupta, A. (2021). Importance of Coding Standard and Code Quality in Software Development. Multidots. https://www.multidots.com/importance-of-code-quality-and-coding-standard-in-software-development/</sub>
 
 ### ES6
 I am making use of ES6, which allows me to use arrow functions, simplified object and arrow creation and `let` and `const` variables.
