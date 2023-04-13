@@ -16,6 +16,7 @@
 * [Local Dev Environment](https://github.com/TristanBrattinga/bloktech/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/TristanBrattinga/bloktech/wiki/Linters-and-standards)
 * [Deployment](https://github.com/TristanBrattinga/bloktech/wiki/Deployment)
+* [Dependencies & devDependencies](https://github.com/TristanBrattinga/bloktech/wiki/Dependencies-&-devDependencies)
 
 ## Server-side | 
 * [Templating engine](https://github.com/TristanBrattinga/bloktech/wiki/Templating-Engine)
