@@ -69,6 +69,7 @@ I used the `NPM package manager` with Node.js to install and use packages for my
 ### devDependencies
 * [nodemon](https://nodemon.io/): will monitor for any changes in your source code and automatically restart your server. Perfect for development.
 * [eslint](https://eslint.org/): statically analyzes your code to quickly find problems. It is built into most text editors and you can run ESLint as part of your continuous integration pipeline.
+  * [eslint-config-prettier](https://prettier.io/)
   * eslint-config-standard
   * eslint-plugin-import
   * eslint-plugin-n
