@@ -29,6 +29,5 @@
 * [Client-side Component](https://github.com/TristanBrattinga/bloktech/wiki/Client-side-Component)
 
 ## Meta | 
-* [Feedback](https://github.com/TristanBrattinga/bloktech/wiki/Feedback)
-* [Process](https://github.com/TristanBrattinga/bloktech/wiki/Process)
 * [Resources](https://github.com/TristanBrattinga/bloktech/wiki/Resources)
+* [Process](https://github.com/TristanBrattinga/bloktech/wiki/Process)
