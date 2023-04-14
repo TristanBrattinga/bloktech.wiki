@@ -45,4 +45,4 @@ For inspiration & moodboard
 * [Google Images](https://www.google.nl/imghp?hl=nl&ogbl)
 
 For colors
-* [https://coolors.co/](Coolors) 
+* [Coolors](https://coolors.co/) 
