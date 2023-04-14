@@ -3,7 +3,7 @@
 <img src="https://user-images.githubusercontent.com/96078643/231744412-709bc24f-a428-4dc8-a32c-c2fb59199082.png" width="500px">
 
 
-<sub>Redirect Notice. (z.d.-b). https://www.google.com/url?sa=i&url=https%3A%2F%2Fqavalidation.com%2F2018%2F07%2Fgit-push-pull-commands-local-repository-to-github.html%2F&psig=AOvVaw3cktB4XzFyBj8KF07Qcta0&ust=1681471474082000&source=images&cd=vfe&ved=0CBEQjRxqFwoTCNCcwMDfpv4CFQAAAAAdAAAAABAE</sub>
+<sub>Patro, S. (2020, 30 december). Git push pull commands - local repository to github - qavalidation. qavalidation. https://qavalidation.com/2018/07/git-push-pull-commands-local-repository-to-github.html/</sub>
 
 Version control is a system used to manage changes to files or projects over time. With version control, you can keep track of modifications made to the code, collaborate with team members, and go back to previous versions if needed.
 
