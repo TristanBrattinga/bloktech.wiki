@@ -1,7 +1,5 @@
 # Job stories(6x) 💡 
 
-IMAGE HERE
-
 To find out what my concept would be, I had to write some job stories. Down below you can find six job stories I wrote. From these six job stories I will chose one. On this one I will base the idea of my concept. You can see it as a "Design Challenge" or a.k.a "Job to be done".
 
 1. When I like an artist, I want to know if there will be a tour or show, so I can go to a concert of this artist and not miss it.
