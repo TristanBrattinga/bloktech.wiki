@@ -1,16 +1,6 @@
-Write about how you structured your server and the client / server flow.
-
-
-How did you structure your routes (did you mvc)?
-
 # Application Structure 🏢  
 
 ## Client-server Flow ↔️ 
-
-
-
-
-
 
 <img src="https://user-images.githubusercontent.com/96078643/231589151-7a27ad66-aecf-466f-8e94-3a5040a35777.png" height="350px">
 
