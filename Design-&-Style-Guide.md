@@ -30,14 +30,10 @@ For the brand title I had a really tough time, because coming up with names, nev
 The final name I came up with is: **Mix & Match**. I like this brand name, because it easily represents what the application is for.
 
 # Colors
-TBD
+For the colors I have used red, white, black and navy. For the background I have used a linear gradient.
 
 # Fonts
-For the fonts i 
-
-
-# Assets????
-
+For the fonts I have used Montserrat as the main font. The fallback fonts are Arial, Helvetica, sans-serif. 
 
 ***
 
