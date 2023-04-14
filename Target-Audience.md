@@ -16,6 +16,10 @@ To really get to know the target audience I decided to do a couple of interviews
 3. Have you ever attended a concert or event alone? If so, how did you feel about the experience?
 4. What kind of social experiences do you typically look for when attending concerts or events? Do you go with friends, meet new people, or prefer to stick to yourself?
 
+
+***
+
+
 ### Answers:
 
 **Serena:**
@@ -38,5 +42,7 @@ To really get to know the target audience I decided to do a couple of interviews
 2. I usually buy tickets online, but I'll try to buy them from the venue website or a smaller ticketing site. If is an event that will not sell out quickly, I will try to buy tickets via Ticketswap. That way the tickets will be cheaper.
 3. I've gone to a few concerts alone, and I actually really enjoy it. I can focus more on the music and the experience without having to worry about anyone else. Also, I've met some cool people at shows when I'm alone.
 4. I like meeting new people at concerts and events, especially if they're fans of the same artists as me. It's nice to connect with people who share the same interests.
+
+***
 
 My take from these interviews is that the target audience buys there tickets online and sometimes don't know when an artist will be doing a show. A lot is handled through social media or friend groups. Maybe social media integration can also be a good feature for my application. There is also an opening in finding people who also wanna go to the same concerts, but don't have anyone to go with.
