@@ -48,7 +48,9 @@ getLocationBtn.addEventListener('click', () => {
 
 Zoals hierboven is te zien roep ik binnen de `getCurrentPosition()` functie mijn `sendPosition()` functie aan. Met deze
 functie maak ik een request naar de server. Dit doe ik door een `POST` request te maken naar de `/location` route. Ik
-stuur hier de opgehaalde position coördinaten mee via de body naar de server. Dit alles doe ik met een `Promise`, zodat
+geef de header `XMLHttpRequest` mee om te zorgen dat er in de server code hoe dan ook JSON terug komt i.p.v. mijn
+EJS-template dat gerendered wordt wanneer er geen JavaScript is. Verder stuur ik hier de opgehaalde position coördinaten
+mee via de body naar de server. Dit alles doe ik met een `Promise`, zodat
 de request asynchroon verloopt en ik eventuele errors kan opvangen. Als de ontvangen response goed is, roep ik
 de `createElements()` functie aan een geef ik hier de ontvangen data aan mee.
 
@@ -57,7 +59,9 @@ const sendPosition = (position) => {
   fetch('/location', {
     method:  'POST',
     headers: {
-      'Content-Type': 'application/json'
+      'Content-Type':     'application/json',
+      Accept:             'application/json',
+      'X-requested-With': 'XMLHttpRequest',
     },
     body:    JSON.stringify({
       latitude:  position.coords.latitude,
@@ -73,7 +77,7 @@ const sendPosition = (position) => {
 Met de `createElements()` functie injecteer ik html elementen in de DOM. Wanneer deze functie wordt aangeroepen verberg
 ik de loading state. Ik loop over de cityData die wordt meegestuurd vanaf de server want dit is een `Array`. Voor iedere
 stad (wat er bijna altijd maar 1 is), maak ik een `<h2/>`, `<h3/>`, `<h4/>` aan. Ik zet de waarde van de h2 gelijk aan
-de `city.name`, de h3 gelijk aan de `city.country` en de h4 gelijk `city.state`. Alle gemaakte elementen voeg ik toe 
+de `city.name`, de h3 gelijk aan de `city.country` en de h4 gelijk `city.state`. Alle gemaakte elementen voeg ik toe
 aan de bestaande container in mijn HTML. Op deze manier kan ik de response van de server tonen.
 
 ```javascript
