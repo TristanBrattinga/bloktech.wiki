@@ -83,14 +83,14 @@ geocoding heeft. Dit houdt in van coördinaten naar plaats en normale geocoding 
 Ik heb deze API gevonden op het internet, maar de website zag eruit alsof het uit 2010 kwam en ik begreep er niks van. 
 Er is wel een mogelijkheid om steden hiermee op te halen, maar ik ben gelijk verder gaan kijken naar een andere optie. 
 
-<img src="/images/geonames.png" alt="">
+<img width="694" alt="geonames" src="https://github.com/TristanBrattinga/bloktech/assets/96078643/a38d392b-2033-42f8-9f1b-f30fb348548f">
 
 #### GeoDB Cities API
 
 Deze API was opzich wel duidelijk qua documentatie, maar er moesten teveel params meegegeven worden en de demo werkte
 niet echt. Dit was voor mij genoeg reden om verder te kijken naar iets beters.
 
-<img src="/images/geodb.png" alt="">
+<img width="1152" alt="geodb" src="https://github.com/TristanBrattinga/bloktech/assets/96078643/e618f06c-7b01-455c-b4ed-300cc393a9b2">
 
 #### Country State City API
 
@@ -98,8 +98,9 @@ Met `Country State City API` kan je eigenlijk alleen maar zoeken naar steden in 
 geval is dit dus niet handig, omdat ik opzoek ben neer het ophalen van huidige stad waar de gebruiker zich in bevindt.
 De API heeft wel een hele duidelijke documentatie en ziet er zeker gebruiksvriendelijk uit.
 
-<img src="/images/countrystatecity.png" alt="" height="250px">
-<img src="/images/countrystatecity2.png" alt="" height="250px">
+<img width="296" alt="countrystatecity" src="https://github.com/TristanBrattinga/bloktech/assets/96078643/24c19845-7113-41a9-ad67-9e6e8726182e">
+<img width="296" alt="countrystatecity" src="https://github.com/TristanBrattinga/bloktech/assets/96078643/319ddb87-47b2-4be6-9619-35479549bb53">
+
 
 #### API Ninjas
 
@@ -107,7 +108,7 @@ De API library van API Ninjas is extreem uitgebreid. Zij hebben 81 verschillende
 kan maken in een maand. Of je moet dit voor commercieel gebruik inzetten, maar anders kom je hier nooit aan. Zij hebben
 een API voor reverse geocoding en gewone geocoding.
 
-**Hier NOG VERGELIJKING MAKEN**
+
 
 ### API Ninjas
 
@@ -115,18 +116,18 @@ Ik heb uiteindelijk gekozen voor de API van API Ninjas, omdat deze library heel 
 makkelijk. Ze hebben bij iedere API een demo die je gelijk kan testen en de documentatie is heel duidelijk. De keuze was
 snel gemaakt na het vergelijken van de bovenstaande API's. API Ninjas heeft de reverse en gewone geocoding API.
 
-<img src="/images/api-dir.jpeg" alt="">
+![api-dir](https://github.com/TristanBrattinga/bloktech/assets/96078643/5fb1d1ce-96ab-416c-b3bc-62183ddce84c)
 
 Ik moest uiteraard wel een API-key aanvragen. Dit heb ik gedaan door simpel een account te creëren en een API-key aan te
 vragen. Deze krijg je gelijk te zien op de website en hoef je geen mail voor te krijgen. Super handig! Hieronder is te
 zien hoe de API werkt. Je bent verplicht een lengte- en breedtegraad mee te geven en dan krijg je de dichtstbijzijnde
 stad terug als response.
 
-<img src="/images/api-reverse.jpeg" alt="">
+![api-reverse](https://github.com/TristanBrattinga/bloktech/assets/96078643/d3716413-c0d2-45d2-836d-c0569ad08a42)
 
 Hieronder staat ook nog een code voorbeeld die uitlegt hoe je de API voor verschillende programmeertalen kan gebruiken.
 
-<img src="/images/api-poss.png" alt="">
+<img width="691" alt="api-poss" src="https://github.com/TristanBrattinga/bloktech/assets/96078643/b339fd6a-e2a7-4534-84f5-df15e66e2ef0">
 
 ### Hoe gebruik ik de API
 
